@@ -1,0 +1,56 @@
+月见 · Yuejian — 专有软件许可 / Proprietary License
+Copyright (c) 2026 月汐 (yueximaomao). All rights reserved.
+
+本仓库（以下简称「本仓库」）仅用于分发月见桌面应用（以下简称「本软件」）的
+编译产物（安装包）及相关说明文档、界面截图。
+
+1. 许可范围
+   本软件以编译后的安装包形式提供，仅供个人在自有设备上安装与使用。
+   本仓库不提供源代码，亦未授予任何源代码层面的权利。
+
+2. 明确禁止
+   在未获得版权持有人事先书面许可的情况下，任何人不得：
+   a) 对本软件进行反编译、反汇编、解密，或以其他方式尝试获取源代码；
+   b) 修改、翻译、演绎本软件，或基于本软件制作衍生作品；
+   c) 复制、分发、转售、出租、出借本软件或其安装包，或将本软件包含在
+      任何商业产品、付费服务、镜像站点中；
+   d) 移除或隐藏本软件中的版权声明、许可声明或其他权利标识；
+   e) 将本软件用于任何违法用途。
+
+3. 文档与截图
+   本仓库中的 README、界面截图可用于介绍、评测本软件之目的，
+   但须注明来源，且不得用于暗示背书或商业推广。
+
+4. 无担保
+   本软件按「现状」提供，不附带任何明示或默示的担保，包括但不限于
+   适销性、特定用途适用性和不侵权的担保。在任何情况下，版权持有人
+   均不对因使用或无法使用本软件而产生的任何索赔、损害或其他责任负责。
+
+5. 终止
+   违反上述任一条款即自动终止本许可，你应立即停止使用并删除本软件的全部副本。
+
+6. 适用法律
+   本许可受中华人民共和国法律管辖。
+
+如需授权（商业使用、二次分发、定制开发等），请通过本仓库 Issue 联系作者。
+
+---
+
+Yuejian — Proprietary License
+Copyright (c) 2026 Yueximaomao. All rights reserved.
+
+This repository distributes only the compiled installer of the Yuejian desktop
+application, together with documentation and screenshots. No source code is
+provided and no source-level rights are granted.
+
+You may install and use the software for personal, non-commercial purposes on
+devices you own. You may not reverse engineer, decompile, disassemble, modify,
+redistribute, resell, sublicense, or include the software in any commercial
+product or paid service without prior written permission from the copyright
+holder.
+
+The software is provided "AS IS", without warranty of any kind, express or
+implied. In no event shall the copyright holder be liable for any claim, damages
+or other liability arising from the use of the software.
+
+Any violation terminates this license immediately.
